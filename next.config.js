@@ -87,6 +87,20 @@ const nextConfig = {
         ],
       },
       {
+        // Kill-switch SW: siempre fresco para poder sustituir workers legados.
+        source: '/sw.js',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'no-cache, no-store, must-revalidate',
+          },
+          {
+            key: 'Service-Worker-Allowed',
+            value: '/',
+          },
+        ],
+      },
+      {
         source: '/sitemap.xml',
         headers: [
           {

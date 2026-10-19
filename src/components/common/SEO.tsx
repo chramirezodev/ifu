@@ -1,6 +1,7 @@
 import Head from 'next/head'
 import { useRouter } from 'next/router'
 import { useCMS } from '@/context/CMSContext'
+import { MARDINI_OG_IMAGE_PATH, resolveOgImageUrl } from '@/lib/cms/ogImage'
 
 interface OpenGraphData {
   site_name: string
@@ -44,7 +45,7 @@ const SEO = ({
     title: seo.defaultTitle,
     description: seo.defaultDescription,
     keywords: seo.keywords,
-    image: seo.ogImageUrl || '/images/Logos/mardini-logo.png',
+    image: resolveOgImageUrl(seo.ogImageUrl || MARDINI_OG_IMAGE_PATH),
     twitterHandle: seo.twitterHandle || '@mardinilawfirm',
   }
 
@@ -57,9 +58,12 @@ const SEO = ({
   const esUrl = `${baseUrl}${path}`
   const enUrl = `${baseUrl}/en${path === '/' ? '' : path}`
   const url = isEnglish ? enUrl : esUrl
-  const imagePath = defaultMetaTags.image.startsWith('http')
-    ? defaultMetaTags.image
-    : `${baseUrl}${defaultMetaTags.image.startsWith('/') ? '' : '/'}${defaultMetaTags.image}`
+  const resolvedImage = resolveOgImageUrl(
+    openGraph.image || defaultMetaTags.image,
+  )
+  const imagePath = resolvedImage.startsWith('http')
+    ? resolvedImage
+    : `${baseUrl}${resolvedImage.startsWith('/') ? '' : '/'}${resolvedImage}`
 
   const ogData: OpenGraphData = {
     site_name: defaultMetaTags.siteName,
@@ -67,8 +71,9 @@ const SEO = ({
     description: resolvedDescription,
     url,
     type: 'website',
-    image: imagePath,
     ...openGraph,
+    // Imagen resuelta al final: evita logo viejo desde CMS/openGraph.
+    image: imagePath,
   }
 
   const twitterData: TwitterData = {
@@ -77,6 +82,7 @@ const SEO = ({
     title: resolvedTitle,
     description: resolvedDescription,
     ...twitter,
+    image: imagePath,
   }
 
   const structuredData = {
@@ -130,6 +136,8 @@ const SEO = ({
       <meta property="og:url" content={ogData.url} />
       <meta property="og:type" content={ogData.type} />
       {ogData.image && <meta property="og:image" content={ogData.image} />}
+      {ogData.image && <meta property="og:image:secure_url" content={ogData.image} />}
+      {ogData.image && <meta property="og:image:alt" content={resolvedTitle} />}
       <meta property="og:locale" content={isEnglish ? 'en_US' : 'es_US'} />
       <meta property="og:locale:alternate" content={isEnglish ? 'es_US' : 'en_US'} />
 

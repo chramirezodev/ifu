@@ -7,6 +7,7 @@ import type {
   CMSService,
   CMSTestimonial,
 } from './types'
+import { resolveOgImageUrl } from './ogImage'
 import { getPayloadClient, mediaUrl } from './payload'
 
 type Locale = 'es' | 'en' | string
@@ -219,7 +220,9 @@ export async function fetchCMSData(locale: Locale = 'es'): Promise<CMSData> {
         defaultDescription:
           seo.defaultDescription || fb.seo.defaultDescription,
         keywords: seo.keywords || fb.seo.keywords,
-        ogImageUrl: mediaUrl(seo.ogImage, seo.ogImageUrl || fb.seo.ogImageUrl),
+        ogImageUrl: resolveOgImageUrl(
+          mediaUrl(seo.ogImage, seo.ogImageUrl || fb.seo.ogImageUrl),
+        ),
         twitterHandle: seo.twitterHandle || fb.seo.twitterHandle,
       },
       homeHero: {

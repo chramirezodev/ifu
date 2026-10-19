@@ -2,8 +2,10 @@ import '@/styles/globals.css'
 import type { AppProps } from 'next/app'
 import { appWithTranslation } from 'next-i18next'
 import Head from 'next/head'
+import { useEffect } from 'react'
 import GoogleAnalytics from '@/components/common/GoogleAnalytics'
 import { CMSProvider } from '@/context/CMSContext'
+import { clearStaleClientCache } from '@/lib/clear-stale-client-cache'
 import type { CMSData } from '@/lib/cms/types'
 
 type AppPageProps = {
@@ -12,6 +14,10 @@ type AppPageProps = {
 
 function App({ Component, pageProps }: AppProps<AppPageProps>) {
   const { cms, ...rest } = pageProps
+
+  useEffect(() => {
+    void clearStaleClientCache()
+  }, [])
 
   return (
     <CMSProvider value={cms}>
