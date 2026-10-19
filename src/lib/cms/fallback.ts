@@ -43,7 +43,7 @@ export const fallbackCMS: CMSData = {
       'Representación legal estratégica en inmigración ante USCIS, EOIR y BIA. Visas, residencia permanente, naturalización, asilo, VAWA y Visa U.',
     keywords:
       'abogado inmigración, immigration attorney, USCIS, EOIR, BIA, green card, naturalización, asilo, VAWA, visa U, Mardini Law Firm',
-    ogImageUrl: '/images/Logos/mardini-logo.png?v=mardini-og-20261019',
+    ogImageUrl: '/images/Logos/mardini-og.png?v=mardini-header-og-20261019',
     twitterHandle: '',
   },
   homeHero: {
