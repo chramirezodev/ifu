@@ -54,14 +54,14 @@ const confirmationCopy = {
     subject: 'Hemos recibido su mensaje - Mardini Law Firm',
     greeting: (name: string) => `Estimado/a ${name},`,
     body: 'Hemos recibido su mensaje y un miembro de nuestro equipo se pondrá en contacto con usted a la brevedad.',
-    urgent: 'Si su consulta es urgente, puede escribirnos por WhatsApp o llamarnos al +1 (754) 234-4284.',
+    urgent: 'Si su consulta es urgente, puede escribirnos por WhatsApp o llamarnos al +1 (954) 803-4274.',
     closing: 'Atentamente,',
   },
   en: {
     subject: 'We have received your message - Mardini Law Firm',
     greeting: (name: string) => `Dear ${name},`,
     body: 'We have received your message and a member of our team will contact you shortly.',
-    urgent: 'If your matter is urgent, you can message us on WhatsApp or call us at +1 (754) 234-4284.',
+    urgent: 'If your matter is urgent, you can message us on WhatsApp or call us at +1 (954) 803-4274.',
     closing: 'Sincerely,',
   },
 };

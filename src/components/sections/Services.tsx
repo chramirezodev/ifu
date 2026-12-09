@@ -369,11 +369,11 @@ const Services = () => {
       <section id="servicios" className="py-24 bg-white relative overflow-hidden">
         <div className="container mx-auto px-4 max-w-6xl relative z-10">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4 text-gray-900">
+            <h2 className="section-heading">
               {t('services.title')}
             </h2>
-            <div className="w-24 h-1 bg-usa-blue mx-auto mb-6" />
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <div className="section-heading-bar" />
+            <p className="section-subtitle">
               {t('services.subtitle')}
             </p>
           </div>
@@ -409,7 +409,7 @@ const Services = () => {
           transition={{ duration: 0.8 }}
         >
           <motion.h2 
-            className="text-4xl font-bold mb-4 text-gray-900"
+            className="section-heading"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -418,14 +418,14 @@ const Services = () => {
             {t('services.title')}
           </motion.h2>
           <motion.div 
-            className="w-24 h-1 bg-usa-blue mx-auto mb-6"
+            className="section-heading-bar"
             initial={{ width: 0 }}
             whileInView={{ width: 96 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           />
           <motion.p 
-            className="text-xl text-gray-600 max-w-4xl mx-auto text-justify"
+            className="section-subtitle max-w-4xl text-justify"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}

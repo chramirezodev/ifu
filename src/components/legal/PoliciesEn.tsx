@@ -34,7 +34,7 @@ const PoliciesEn = () => (
           <li>WhatsApp: <WhatsAppLink message={WHATSAPP_MESSAGE_EN} className="text-usa-blue underline" /></li>
           <li>Email: <a href="mailto:info@mardinilawfirm.com" className="text-usa-blue underline">info@mardinilawfirm.com</a></li>
           <li>Location: 7224 NW 116th Way, Parkland, FL 33076</li>
-          <li>Business hours: Monday to Friday, 8 am to 6 pm ET.</li>
+          <li>Business hours: 24/7.</li>
         </ul>
         <p className="text-sm text-gray-500">We reserve the right to modify these policies at any time. We recommend reviewing this page periodically to stay informed of any updates.</p>
       </div>

@@ -29,7 +29,7 @@ export default function BlogPreview({ title, subtitle, posts }: BlogPreviewProps
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
-            className="text-4xl font-bold text-gray-900 mb-4"
+            className="section-heading"
           >
             {title}
           </motion.h2>
@@ -38,7 +38,7 @@ export default function BlogPreview({ title, subtitle, posts }: BlogPreviewProps
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-xl text-gray-600"
+            className="section-subtitle"
           >
             {subtitle}
           </motion.p>

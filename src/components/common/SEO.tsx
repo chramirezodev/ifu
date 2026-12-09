@@ -93,7 +93,7 @@ const SEO = ({
     url: baseUrl,
     logo: `${baseUrl}/images/Logos/mardini-logo.png`,
     image: ogData.image || `${baseUrl}/images/Logos/mardini-logo.png`,
-    telephone: siteSettings.phone || '+1-754-234-4284',
+    telephone: siteSettings.phone || '+1-954-803-4274',
     email: siteSettings.email || 'info@mardinilawfirm.com',
     address: {
       '@type': 'PostalAddress',

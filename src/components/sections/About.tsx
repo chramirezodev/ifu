@@ -48,7 +48,7 @@ export default function About({ title, content, values, imageUrl }: AboutProps) 
           transition={{ duration: 0.8 }}
         >
           <motion.h2 
-            className="text-4xl font-bold mb-4 text-gray-900"
+            className="section-heading"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -57,7 +57,7 @@ export default function About({ title, content, values, imageUrl }: AboutProps) 
             {resolvedTitle}
           </motion.h2>
           <motion.div 
-            className="w-24 h-1 bg-usa-blue mx-auto mb-6"
+            className="section-heading-bar"
             initial={{ width: 0 }}
             whileInView={{ width: 96 }}
             viewport={{ once: true }}

@@ -39,7 +39,7 @@ const Politicas = () => {
         <ul className="mb-4">
           <li>WhatsApp: <WhatsAppLink className="text-usa-blue underline" /></li>
           <li>Email: <a href="mailto:info@mardinilawfirm.com" className="text-usa-blue underline">info@mardinilawfirm.com</a></li>
-          <li>Horario de atención: Lunes a Viernes de 8 am a 6 pm ET.</li>
+          <li>Horario de atención: 24/7.</li>
         </ul>
         <p className="text-sm text-gray-500">Nos reservamos el derecho de modificar estas políticas en cualquier momento. Recomendamos revisar periódicamente esta página para estar al tanto de cualquier actualización.</p>
       </div>

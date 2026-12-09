@@ -17,6 +17,19 @@
 }
 
 @layer components {
+  /* Títulos de sección unificados (referencia: Nosotros / Roger Mardini) */
+  .section-heading {
+    @apply text-4xl font-bold mb-4 text-gray-900;
+  }
+
+  .section-heading-bar {
+    @apply w-24 h-1 bg-usa-blue mx-auto mb-6;
+  }
+
+  .section-subtitle {
+    @apply text-xl text-gray-600 max-w-3xl mx-auto;
+  }
+
   .btn {
     @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium transition-colors duration-200;
   }

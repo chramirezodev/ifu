@@ -95,8 +95,9 @@ export default function Home() {
           <Contact />
           <section className="py-12 bg-gray-50 mt-8 w-full">
             <div className="container mx-auto px-4 max-w-4xl text-center">
-              <h2 className="text-3xl font-bold text-usa-blue mb-4">{t('news.title')}</h2>
-              <p className="text-lg text-gray-700 mb-8">{t('news.subtitle')}</p>
+              <h2 className="section-heading">{t('news.title')}</h2>
+              <div className="section-heading-bar" />
+              <p className="section-subtitle mb-8">{t('news.subtitle')}</p>
               {loadingNews ? (
                 <div className="text-gray-500 py-8">{t('news.loading')}</div>
               ) : errorNews ? (
@@ -141,7 +142,7 @@ export default function Home() {
           </section>
           <section className="w-full py-16 bg-brand-navy text-white">
             <div className="container mx-auto px-4 max-w-4xl text-center">
-              <h2 className="text-3xl font-bold mb-4">{t('cta.title')}</h2>
+              <h2 className="text-4xl font-bold mb-4">{t('cta.title')}</h2>
               <p className="text-lg text-gray-200 mb-8 max-w-3xl mx-auto">{t('cta.text')}</p>
               <a
                 href={`https://wa.me/${siteSettings.whatsappNumber}?text=${encodeURIComponent(siteSettings.consultationWhatsAppMessage)}`}

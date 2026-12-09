@@ -207,9 +207,9 @@ const Contact = () => {
 
       <div className="container mx-auto px-4 max-w-6xl relative z-10">
         <div className="text-center mb-16">
-          <h2 className="text-4xl font-bold mb-4 text-gray-900">{t('contact.title')}</h2>
-          <div className="w-24 h-1 bg-usa-blue mx-auto mb-6" />
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">{t('contact.description')}</p>
+          <h2 className="section-heading">{t('contact.title')}</h2>
+          <div className="section-heading-bar" />
+          <p className="section-subtitle">{t('contact.description')}</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">

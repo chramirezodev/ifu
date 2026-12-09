@@ -33,7 +33,7 @@ const Welcome = () => {
             <p className="mb-3 text-sm font-semibold uppercase tracking-[0.2em] text-brand-silver">
               {homeWelcome.eyebrow}
             </p>
-            <h2 className="mb-6 font-serif text-4xl font-bold text-brand-navy">
+            <h2 className="section-heading mb-6 font-serif text-brand-navy text-left">
               {homeWelcome.name}
             </h2>
             {homeWelcome.paragraphs.map((paragraph, index) => (

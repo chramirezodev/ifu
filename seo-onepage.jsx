@@ -19,7 +19,7 @@ const OnPageSEO = ({
     "logo": `${canonicalUrl}/images/Logos/mardini-logo.jpeg`,
     "image": [`${canonicalUrl}${ogImage}`],
     "priceRange": "$$",
-    "telephone": "+1-754-234-4284",
+    "telephone": "+1-954-803-4274",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "7224 NW 116th Way",

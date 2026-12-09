@@ -101,7 +101,7 @@ const Priority = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.h2 
-              className="text-4xl font-bold mb-6 text-gray-900"
+              className="section-heading mb-6"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}

@@ -68,9 +68,9 @@ export const fallbackCMSEn: CMSData = {
     ...fallbackCMS.siteSettings,
     slogan: 'Your future, our priority',
     whatsappAutoMessage:
-      'Hello! Thank you for contacting Mardini Law Firm. We have received your message and a member of our team will get back to you very soon. If your matter is urgent, you can also email us at info@mardinilawfirm.com or call us at (754) 234-4284.',
+      'Hello! Thank you for contacting Mardini Law Firm. We have received your message and a member of our team will get back to you very soon. If your matter is urgent, you can also email us at info@mardinilawfirm.com or call us at (954) 803-4274.',
     consultationWhatsAppMessage: 'Hello, I would like to schedule a consultation with Mardini Law Firm.',
-    workHours: 'Monday to Friday: 9:00 AM - 5:00 PM',
+    workHours: '24/7',
     footerServiceLabels: [
       'Immigration Court Representation',
       'Defensive and Affirmative Asylum',

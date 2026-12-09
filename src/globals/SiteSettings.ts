@@ -67,7 +67,7 @@ export const SiteSettings: GlobalConfig = {
               type: 'text',
               required: true,
               admin: {
-                description: 'Ej. +1 (754) 234-4284',
+                description: 'Ej. +1 (954) 803-4274',
               },
             },
             {
@@ -76,7 +76,7 @@ export const SiteSettings: GlobalConfig = {
               type: 'text',
               required: true,
               admin: {
-                description: 'Ej. 17542344284 (sin espacios ni +).',
+                description: 'Ej. 19548034274 (sin espacios ni +).',
               },
             },
             {
