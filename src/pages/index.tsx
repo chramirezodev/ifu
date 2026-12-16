@@ -142,7 +142,7 @@ export default function Home() {
           </section>
           <section className="w-full py-16 bg-brand-navy text-white">
             <div className="container mx-auto px-4 max-w-4xl text-center">
-              <h2 className="text-4xl font-bold mb-4">{t('cta.title')}</h2>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">{t('cta.title')}</h2>
               <p className="text-lg text-gray-200 mb-8 max-w-3xl mx-auto">{t('cta.text')}</p>
               <a
                 href={`https://wa.me/${siteSettings.whatsappNumber}?text=${encodeURIComponent(siteSettings.consultationWhatsAppMessage)}`}

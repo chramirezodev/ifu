@@ -17,9 +17,14 @@
 }
 
 @layer components {
-  /* Títulos de sección unificados (referencia: Nosotros / Roger Mardini) */
+  /*
+   * Títulos de sección unificados.
+   * Móvil: text-3xl (30px) — menos “exagerado” en pantallas cortas / títulos largos.
+   * Desktop: text-4xl (36px) — misma jerarquía en Nosotros, Servicios, Por qué, Contacto, etc.
+   * Roger Mardini usa la misma clase; solo cambia tipografía (serif Cinzel).
+   */
   .section-heading {
-    @apply text-4xl font-bold mb-4 text-gray-900;
+    @apply text-3xl md:text-4xl font-bold mb-4 text-gray-900;
   }
 
   .section-heading-bar {
@@ -27,7 +32,7 @@
   }
 
   .section-subtitle {
-    @apply text-xl text-gray-600 max-w-3xl mx-auto;
+    @apply text-lg md:text-xl text-gray-600 max-w-3xl mx-auto;
   }
 
   .btn {
